@@ -1,6 +1,0 @@
-artifact_location: file:///c:\Users\User\jupyter/mlruns/814108884765870978
-creation_time: 1765819955958
-experiment_id: '814108884765870978'
-last_update_time: 1765819955958
-lifecycle_stage: active
-name: Telco Churn - XGBoost
